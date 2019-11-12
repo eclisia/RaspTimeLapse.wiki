@@ -13,13 +13,14 @@ Then paste it on Boot directory of the SDCard.
 ### Create Wifi configuration file
 Create a simple file named : _**wpa_supplicant.conf**_
 This file shall contains the following instructions:
-''' 
+
+```batch
 country=fr
 update_config=1
 ctrl_interface=/var/run/wpa_supplicant
 network={
-scan_ssid=1
-ssid="Livebox-7DFC"
-psk="xAY6oVdkkWqwfjfxEe"
+    scan_ssid=1
+    ssid="my_internet_box"
+    psk="my_wpa_"
 }
-'''
+```
