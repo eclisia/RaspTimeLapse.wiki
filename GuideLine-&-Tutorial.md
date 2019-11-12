@@ -45,3 +45,7 @@ From the hardware interface of Raspberry, you need to enable the camera module :
 Then in "Interface" menu, activate Camera (and VNC if you want remote desktop)
 
 # The code
+
+# Tips & Tools :)
+## Backup of Raspberry
+https://projetsdiy.fr/sauvegarder-cloner-carte-sd-raspberry-pi/
