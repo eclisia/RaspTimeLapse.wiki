@@ -7,4 +7,4 @@ Nothing else that a concatenation a numerous information from official documenta
 Only implementation of TimeLapse feature
 
 # Let's start
-Refer to 
+Refer to [Link](https://github.com/eclisia/RaspTimeLapse/wiki/GuideLine-&-Tutorial)
