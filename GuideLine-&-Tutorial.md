@@ -24,3 +24,13 @@ network={
     psk="my_wpa_"
 }
 ```
+
+Then paste it on the root of Boot directory.
+
+### Start the Raspberry
+Unmount the SD card from the computer and install it inside the Raspberry & plug it/ power it.
+
+Atfer few minutes, the rapsberry it up.
+To check its IP, two ways : 
+1. rely on the DNS feature : `ping raspberry-local -4` on terminal
+2. check the IP from the Admin GUI of your Internet Lan box.
